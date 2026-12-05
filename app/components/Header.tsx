@@ -12,6 +12,7 @@ const links = [
   { href: "/servicios", label: "Servicios" },
   { href: "/soluciones", label: "Soluciones" },
   { href: "/blog", label: "Blog" },
+  { href: "/academy", label: "Academy" },
   { href: "/#use-cases", label: "Casos" },
   { href: "/#recomendaciones", label: "Recomendaciones" },
 ];
@@ -55,7 +56,7 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-7" aria-label="Principal">
+        <nav className="hidden lg:flex items-center gap-7" aria-label="Principal">
           <Link
             href="/#sobre-mi"
             className="text-sm text-muted hover:text-fg transition-colors"
@@ -122,7 +123,7 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <div className="hidden lg:flex items-center gap-3">
+          <div className="hidden xl:flex items-center gap-3">
             {socials.map(({ href, label, Icon }) => (
               <a
                 key={label}
@@ -137,7 +138,7 @@ export default function Header() {
             ))}
           </div>
           <button
-            className="md:hidden grid place-items-center w-9 h-9 text-muted hover:text-fg transition-colors"
+            className="lg:hidden grid place-items-center w-9 h-9 text-muted hover:text-fg transition-colors"
             aria-label={open ? "Cerrar menú" : "Abrir menú"}
             onClick={() => setOpen((v) => !v)}
           >
@@ -148,7 +149,7 @@ export default function Header() {
 
       {/* Menú móvil con categorías y subcategorías */}
       {open && (
-        <nav className="md:hidden border-t border-border bg-bg px-6 py-5 max-h-[80vh] overflow-y-auto">
+        <nav className="lg:hidden border-t border-border bg-bg px-6 py-5 max-h-[80vh] overflow-y-auto">
           <div className="flex flex-col gap-4">
             {links.map((l) => (
               <Link
