@@ -3,3 +3,5 @@
  * junto con `ready: true` en lib/academy.ts. Ver ACADEMY-FORMATO.md.
  */
 export { default as regresionLineal } from "./regresion-lineal";
+export { default as regresionLogistica } from "./regresion-logistica";
+export { default as naiveBayes } from "./naive-bayes";
