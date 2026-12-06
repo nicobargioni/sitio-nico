@@ -57,8 +57,8 @@ export const paradigms: Paradigm[] = [
     color: "coral",
     algos: [
       { slug: "k-means", name: "K-Means", short: "k centros que se mueven hasta quedar en el medio de su grupo.", question: "¿Qué grupos hay?", ready: false },
-      { slug: "clustering-jerarquico", name: "Clustering jerárquico", short: "Unir de a pares hasta formar un árbol de grupos.", question: "¿Cómo se anidan los grupos?", ready: false },
-      { slug: "dbscan", name: "DBSCAN", short: "Grupos por densidad, con forma libre y detección de ruido.", question: "¿Dónde se amontonan los puntos?", ready: false },
+      { slug: "clustering-jerarquico", name: "Clustering jerárquico", short: "Unir de a pares hasta formar un árbol de grupos.", question: "¿Cómo se anidan los grupos?", ready: true },
+      { slug: "dbscan", name: "DBSCAN", short: "Grupos por densidad, con forma libre y detección de ruido.", question: "¿Dónde se amontonan los puntos?", ready: true },
       { slug: "mezclas-gaussianas", name: "Mezclas gaussianas", short: "Grupos como campanas que se superponen.", question: "¿Con qué probabilidad es de cada grupo?", ready: false },
       { slug: "pca", name: "PCA", short: "Rotar los datos para quedarte con las direcciones que más varían.", question: "¿Cómo resumo 50 columnas en 2?", ready: false },
       { slug: "t-sne-umap", name: "t-SNE y UMAP", short: "Mapas 2D que respetan quién es vecino de quién.", question: "¿Cómo dibujo datos de muchas dimensiones?", ready: false },
