@@ -14,6 +14,8 @@ import { GLOSARIO as reglasDeAsociacion } from "./reglas-de-asociacion/glosario"
 import { GLOSARIO as regresionLineal } from "./regresion-lineal/glosario";
 import { GLOSARIO as regresionLogistica } from "./regresion-logistica/glosario";
 import { GLOSARIO as svm } from "./svm/glosario";
+import { GLOSARIO as pca } from "./pca/glosario";
+import { GLOSARIO as tSneUmap } from "./t-sne-umap/glosario";
 
 /**
  * Glosarios propios de cada lección, para el índice de /academy/conceptos.
@@ -36,4 +38,6 @@ export const GLOSARIOS_LECCIONES: Record<string, Glosario> = {
   "mezclas-gaussianas": mezclasGaussianas,
   "isolation-forest": isolationForest,
   "reglas-de-asociacion": reglasDeAsociacion,
+  pca,
+  "t-sne-umap": tSneUmap,
 };
