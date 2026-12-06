@@ -7,6 +7,8 @@ import { breadcrumbLd } from "@/lib/jsonld";
 import { site } from "@/lib/site";
 import { paradigms, colorVar } from "@/lib/academy";
 import HubScene from "./_ui/HubScene";
+import { CLAVES_PROFUNDAS } from "./_kit/glosario/profundas";
+import { INDICE } from "./conceptos/_datos/indice";
 
 export const metadata: Metadata = {
   title: "Academy — Machine learning clásico, interactivo",
@@ -40,6 +42,9 @@ export default function AcademyPage() {
               <span><b className="text-fg text-2xl font-display">{total}</b> algoritmos</span>
               <span><b className="text-fg text-2xl font-display">{ready}</b> laboratorios abiertos</span>
             </div>
+            <Link href="/academy/conceptos" className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--cyan)] w-fit hover:underline">
+              ¿Te trabaste con una palabra? Glosario de {INDICE.length} conceptos <FiArrowRight />
+            </Link>
           </div>
           <div className="relative">
             <HubScene />
@@ -131,6 +136,34 @@ export default function AcademyPage() {
           </div>
         </section>
       ))}
+
+      <section className="px-6 pt-16">
+        <div className="max-w-6xl mx-auto">
+          <Reveal>
+            <Link
+              href="/academy/conceptos"
+              className="group rounded-2xl border border-[rgba(8,145,178,.3)] bg-[linear-gradient(135deg,rgba(8,145,178,.07),rgba(255,255,255,.9)_60%)] p-6 md:p-8 grid md:grid-cols-[1fr_auto] gap-6 items-center hover:shadow-[0_16px_50px_-28px_rgba(10,10,15,0.35)] transition-shadow"
+            >
+              <div className="flex flex-col gap-3">
+                <span className="eyebrow" style={{ color: "var(--cyan)" }}>Conceptos</span>
+                <h2 className="font-display text-3xl md:text-4xl font-bold">Las palabras del machine learning, explicadas</h2>
+                <p className="text-muted text-lg max-w-2xl">
+                  Sobreajuste, gradiente, matriz de confusión, F1: cada término de las lecciones con su definición corta, y los{" "}
+                  {CLAVES_PROFUNDAS.length} más importantes con un ejemplo con números, el error común y las lecciones donde aparecen.
+                </p>
+              </div>
+              <div className="flex md:flex-col items-center md:items-end gap-4">
+                <span className="font-mono text-sm text-muted">
+                  <b className="text-fg text-3xl font-display">{INDICE.length}</b> términos
+                </span>
+                <span className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--cyan)]">
+                  Abrir el glosario <FiArrowRight className="group-hover:translate-x-1 transition-transform" />
+                </span>
+              </div>
+            </Link>
+          </Reveal>
+        </div>
+      </section>
     </div>
   );
 }

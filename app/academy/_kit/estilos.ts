@@ -69,6 +69,8 @@ export const CSS = `
 .ac-tip .sg{display:block;font:500 11.5px/1.35 var(--font-geist-mono),monospace;color:#7dd3e6;margin-bottom:6px}
 .ac-tip .d{display:block}
 .ac-tip .ej{display:block;margin-top:7px;padding-top:7px;border-top:1px solid rgba(255,255,255,.12);color:#b8c4d0;font-size:13px}
+.ac-tip .mas{display:inline-block;margin-top:9px;font:600 13px/1.3 var(--font-geist-sans),sans-serif;color:#7dd3e6;text-decoration:none;padding:4px 0}
+.ac-tip .mas:hover,.ac-tip .mas:focus-visible{text-decoration:underline;color:#a5e4f2}
 .ac-tip .ar{position:absolute;width:12px;height:12px;background:#0b1117;transform:rotate(45deg)}
 .ac-tip[data-side=bottom] .ar{top:-5px}
 .ac-tip[data-side=top] .ar{bottom:-5px}

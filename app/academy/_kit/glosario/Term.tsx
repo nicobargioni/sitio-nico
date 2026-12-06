@@ -5,12 +5,15 @@
  * Subrayado punteado cian; abre un globo con la definición al pasar el mouse (desktop), al tocar (celular y tablet)
  * o con Tab (foco) / Enter / espacio (teclado). Cierra con Escape, tocando afuera o al salir el mouse.
  * El globo va en un portal con position fixed: se ubica abajo o arriba según el lugar y se recorta al ancho de la pantalla.
+ * Si el término tiene página en /academy/conceptos, el globo suma un link "Ver más" (ver profundas.ts).
  * Si la clave no existe, muestra el texto sin subrayado (y avisa por consola en desarrollo).
  */
 
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import Link from "next/link";
 import { useGlosario } from "./GlosarioProvider";
+import { rutaProfunda } from "./profundas";
 
 const OPEN_EVT = "ac-term-open";
 const GAP = 10;
@@ -20,6 +23,7 @@ const HDR = 65;
 
 export function Term({ k, children }: { k: string; children?: ReactNode }) {
   const entry = useGlosario()[k];
+  const mas = rutaProfunda(k);
   const uid = useId();
   const tipId = `ac-tip${uid.replace(/[^a-zA-Z0-9_-]/g, "")}`;
   const [open, setOpen] = useState(false);
@@ -172,6 +176,11 @@ export function Term({ k, children }: { k: string; children?: ReactNode }) {
             {entry.sigla && <span className="sg">{entry.sigla}</span>}
             <span className="d">{entry.def}</span>
             {entry.ejemplo && <span className="ej">Ejemplo: {entry.ejemplo}</span>}
+            {mas && (
+              <Link className="mas" href={mas}>
+                Ver más en Conceptos →
+              </Link>
+            )}
           </div>,
           document.body,
         )}
