@@ -13,3 +13,5 @@ export { default as dbscan } from "./dbscan";
 export { default as arbolesDeDecision } from "./arboles-de-decision";
 export { default as randomForest } from "./random-forest";
 export { default as gradientBoosting } from "./gradient-boosting";
+export { default as kMeans } from "./k-means";
+export { default as mezclasGaussianas } from "./mezclas-gaussianas";
