@@ -22,7 +22,9 @@ export type Paradigm = {
   intro: string;
   /** Analogía cotidiana. */
   analogy: string;
-  color: "cyan" | "coral" | "violet" | "emerald";
+  color: "cyan" | "coral" | "violet" | "emerald" | "amber";
+  /** "paradigma" = uno de los cuatro tipos de aprendizaje; "problema" = modelos aplicados organizados por problema. */
+  kind?: "paradigma" | "problema";
   algos: Algo[];
 };
 
@@ -95,6 +97,24 @@ export const paradigms: Paradigm[] = [
       { slug: "sarsa", name: "SARSA", short: "Como Q-Learning, pero aprende de lo que realmente hace.", question: "¿Y si explorar tiene costo?", ready: false },
     ],
   },
+  {
+    slug: "modelos-por-problema",
+    name: "Modelos por problema",
+    kind: "problema",
+    tagline: "Pronosticar, recomendar, medir impacto: los problemas que aparecen en un negocio real.",
+    intro:
+      "Acá no hay algoritmos nuevos. Hay problemas con una forma particular (el tiempo, la relación entre usuarios y productos, la pregunta por la causa) que usan los algoritmos clásicos con ajustes propios y se evalúan distinto. Son los que más aparecen en medios, ecommerce y marketing.",
+    analogy: "Como pasar de aprender herramientas a armar muebles: el martillo y el serrucho son los mismos, lo que cambia es el plano.",
+    color: "amber",
+    algos: [
+      { slug: "series-temporales", name: "Series temporales y pronóstico", short: "Predecir el próximo valor de algo que cambia con el tiempo: ventas, tráfico, demanda.", question: "¿Cuánto vamos a vender el mes que viene?", ready: false },
+      { slug: "anomalias-en-series", name: "Anomalías en series", short: "Separar tendencia, estacionalidad y lo raro para saber cuándo preocuparse.", question: "¿Esta caída es normal o es un problema?", ready: false },
+      { slug: "impacto-causal", name: "Impacto causal y tests A/B", short: "Medir si un cambio funcionó o si fue la temporada.", question: "¿Funcionó el cambio o fue casualidad?", ready: false },
+      { slug: "clientes", name: "Clientes: abandono, supervivencia y valor", short: "Quién se va a ir, cuándo, y cuánto vale cada cliente en total.", question: "¿A quién conviene retener?", ready: false },
+      { slug: "recomendacion", name: "Sistemas de recomendación", short: "Sugerir lo próximo a partir de lo que hicieron vos y gente parecida.", question: "¿Qué le muestro a esta persona?", ready: false },
+      { slug: "pagerank", name: "Grafos y PageRank", short: "La importancia de una página según quién la enlaza.", question: "¿Qué página importa más?", ready: false },
+    ],
+  },
 ];
 
 export function getParadigm(slug: string) {
@@ -112,4 +132,5 @@ export const colorVar: Record<Paradigm["color"], string> = {
   coral: "#f0521f",
   violet: "#7c3aed",
   emerald: "#059669",
+  amber: "#d97706",
 };

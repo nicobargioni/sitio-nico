@@ -16,6 +16,8 @@ export const metadata: Metadata = {
 };
 
 export default function AcademyPage() {
+  const core = paradigms.filter((p) => p.kind !== "problema");
+  const problemas = paradigms.filter((p) => p.kind === "problema");
   const total = paradigms.reduce((s, p) => s + p.algos.length, 0);
   const ready = paradigms.reduce((s, p) => s + p.algos.filter((a) => a.ready).length, 0);
   return (
@@ -34,7 +36,7 @@ export default function AcademyPage() {
               laboratorios donde movés los parámetros y ves al modelo aprender en vivo.
             </p>
             <div className="flex flex-wrap gap-6 font-mono text-sm text-muted">
-              <span><b className="text-fg text-2xl font-display">4</b> paradigmas</span>
+              <span><b className="text-fg text-2xl font-display">{core.length}</b> paradigmas</span>
               <span><b className="text-fg text-2xl font-display">{total}</b> algoritmos</span>
               <span><b className="text-fg text-2xl font-display">{ready}</b> laboratorios abiertos</span>
             </div>
@@ -56,7 +58,7 @@ export default function AcademyPage() {
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-5">
-            {paradigms.map((p, i) => (
+            {core.map((p, i) => (
               <Reveal key={p.slug} delay={i * 80}>
                 <Link
                   href={`/academy/${p.slug}`}
@@ -91,6 +93,44 @@ export default function AcademyPage() {
           </div>
         </div>
       </section>
+
+      {problemas.map((p) => (
+        <section key={p.slug} className="px-6 pt-16">
+          <div className="max-w-6xl mx-auto flex flex-col gap-6">
+            <div className="max-w-2xl flex flex-col gap-3">
+              <span className="eyebrow" style={{ color: colorVar[p.color] }}>Más allá de los paradigmas</span>
+              <h2 className="font-display text-3xl md:text-4xl font-bold">{p.name}</h2>
+              <p className="text-muted text-lg">{p.intro}</p>
+            </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {p.algos.map((a, i) => {
+                const inner = (
+                  <>
+                    <span className="font-mono text-xs uppercase tracking-[0.16em]" style={{ color: a.ready ? colorVar[p.color] : "var(--muted-2)" }}>
+                      {a.ready ? "Lección abierta" : "En preparación"}
+                    </span>
+                    <h3 className="font-display text-xl font-bold">{a.name}</h3>
+                    <p className="text-[15px] text-fg/80">{a.short}</p>
+                    <p className="text-sm text-muted mt-auto pt-2">“{a.question}”</p>
+                  </>
+                );
+                const cls = "h-full rounded-2xl border border-border p-5 flex flex-col gap-2";
+                return (
+                  <Reveal key={a.slug} delay={i * 50}>
+                    {a.ready ? (
+                      <Link href={`/academy/${p.slug}/${a.slug}`} className={`${cls} bg-white/90 hover:shadow-[0_16px_50px_-28px_rgba(10,10,15,0.35)] transition-shadow`}>
+                        {inner}
+                      </Link>
+                    ) : (
+                      <div className={`${cls} bg-surface/50`}>{inner}</div>
+                    )}
+                  </Reveal>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      ))}
     </div>
   );
 }

@@ -42,7 +42,7 @@ export default async function ParadigmPage({ params }: { params: Promise<{ parad
           <Link href="/academy" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-fg w-fit">
             <FiArrowLeft /> Academy
           </Link>
-          <span className="eyebrow" style={{ color }}>Paradigma</span>
+          <span className="eyebrow" style={{ color }}>{p.kind === "problema" ? "Modelos por problema" : "Paradigma"}</span>
           <h1 className="font-display text-4xl md:text-6xl font-bold tracking-tight text-balance">{p.name}</h1>
           <p className="text-xl text-fg/80 max-w-3xl">{p.tagline}</p>
           <p className="text-muted max-w-3xl leading-relaxed">{p.intro}</p>
