@@ -38,11 +38,11 @@ export const paradigms: Paradigm[] = [
     algos: [
       { slug: "regresion-lineal", name: "Regresión lineal", short: "La recta que mejor pasa entre los puntos.", question: "¿Cuánto va a valer?", ready: true },
       { slug: "regresion-logistica", name: "Regresión logística", short: "Una probabilidad entre 0 y 1, cortada en un umbral.", question: "¿Sí o no?", ready: true },
-      { slug: "knn", name: "K vecinos más cercanos", short: "Mirá a los k casos más parecidos y votá.", question: "¿A quién se parece?", ready: false },
+      { slug: "knn", name: "K vecinos más cercanos", short: "Mirá a los k casos más parecidos y votá.", question: "¿A quién se parece?", ready: true },
       { slug: "arboles-de-decision", name: "Árboles de decisión", short: "Una cadena de preguntas de sí o no.", question: "¿Qué reglas separan los casos?", ready: false },
       { slug: "random-forest", name: "Random forest", short: "Cientos de árboles distintos votando.", question: "¿Qué dice la mayoría?", ready: false },
       { slug: "gradient-boosting", name: "Gradient boosting (XGBoost)", short: "Árboles en fila: cada uno corrige al anterior.", question: "¿Dónde se equivocó el modelo anterior?", ready: false },
-      { slug: "svm", name: "Máquinas de vectores de soporte", short: "La frontera con el margen más ancho posible.", question: "¿Dónde trazo la línea más segura?", ready: false },
+      { slug: "svm", name: "Máquinas de vectores de soporte", short: "La frontera con el margen más ancho posible.", question: "¿Dónde trazo la línea más segura?", ready: true },
       { slug: "naive-bayes", name: "Naive Bayes", short: "Probabilidades combinadas, asumiendo independencia.", question: "¿Qué es más probable dada la evidencia?", ready: true },
       { slug: "perceptron-multicapa", name: "Perceptrón multicapa", short: "Capas de neuronas simples que aprenden formas curvas.", question: "¿Y si la frontera no es recta?", ready: true },
     ],
