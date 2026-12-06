@@ -8,3 +8,5 @@ export { default as naiveBayes } from "./naive-bayes";
 export { default as perceptronMulticapa } from "./perceptron-multicapa";
 export { default as knn } from "./knn";
 export { default as svm } from "./svm";
+export { default as isolationForest } from "./isolation-forest";
+export { default as reglasDeAsociacion } from "./reglas-de-asociacion";

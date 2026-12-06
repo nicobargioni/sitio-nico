@@ -62,8 +62,8 @@ export const paradigms: Paradigm[] = [
       { slug: "mezclas-gaussianas", name: "Mezclas gaussianas", short: "Grupos como campanas que se superponen.", question: "¿Con qué probabilidad es de cada grupo?", ready: false },
       { slug: "pca", name: "PCA", short: "Rotar los datos para quedarte con las direcciones que más varían.", question: "¿Cómo resumo 50 columnas en 2?", ready: false },
       { slug: "t-sne-umap", name: "t-SNE y UMAP", short: "Mapas 2D que respetan quién es vecino de quién.", question: "¿Cómo dibujo datos de muchas dimensiones?", ready: false },
-      { slug: "isolation-forest", name: "Isolation Forest", short: "Lo raro se aísla con pocos cortes.", question: "¿Qué caso no encaja?", ready: false },
-      { slug: "reglas-de-asociacion", name: "Reglas de asociación (Apriori)", short: "Qué cosas aparecen juntas más de lo esperable.", question: "¿Quién compra pan, compra también…?", ready: false },
+      { slug: "isolation-forest", name: "Isolation Forest", short: "Lo raro se aísla con pocos cortes.", question: "¿Qué caso no encaja?", ready: true },
+      { slug: "reglas-de-asociacion", name: "Reglas de asociación (Apriori)", short: "Qué cosas aparecen juntas más de lo esperable.", question: "¿Quién compra pan, compra también…?", ready: true },
     ],
   },
   {
