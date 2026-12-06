@@ -553,7 +553,7 @@ export function EscenaRetro() {
           </p>
           <p>
             La idea matemática tenía antecedentes, como la tesis de Paul Werbos de 1974. El artículo de 1986 fue el que la
-            popularizó y terminó con el invierno. El gráfico es una red de 2 entradas, 3 neuronas ocultas y 1 salida, con
+            popularizó y reavivó el interés por las redes neuronales. El gráfico es una red de 2 entradas, 3 neuronas ocultas y 1 salida, con
             pesos al azar: <span className="ac-c">cian</span> positivos, <span className="ac-k">coral</span> negativos.
           </p>
         </>,

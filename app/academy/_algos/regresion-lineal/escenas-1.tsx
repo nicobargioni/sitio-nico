@@ -217,7 +217,7 @@ export function EscenaCeres() {
         </>,
         <>
           <p>
-            ¿Por qué al cuadrado? Gauss suponía que el error de cada medición sigue una <Term k="distribucion-normal">campana</Term>: los errores chicos son
+            ¿Por qué al cuadrado? En 1809 Gauss lo justificó suponiendo que el error de cada medición sigue una <Term k="distribucion-normal">campana</Term>: los errores chicos son
             comunes y los grandes, raros. Cada campana cian muestra eso alrededor de la curva.
           </p>
           <p>

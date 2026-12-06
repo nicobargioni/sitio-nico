@@ -163,7 +163,7 @@ export function EscenaMesa() {
             Londres.
           </p>
           <p>
-            El ensayo arranca con una mesa. Alguien tira una bola y queda en algún lugar que vos no ves. La pregunta:
+            En el ensayo aparece una mesa. Alguien tira una bola y queda en algún lugar que vos no ves. La pregunta:
             ¿dónde está? Por ahora no tenés idea, y la curva de abajo es plana: cualquier lugar es igual de creíble.
           </p>
         </>,

@@ -280,7 +280,7 @@ export function EscenaRosenblatt() {
         <>
           <p>
             Pocos años después se demostró que, si existe una recta que separa las dos clases, la regla la encuentra en
-            una cantidad finita de correcciones. En 1960 Rosenblatt construyó una versión física, el Mark I, con una
+            una cantidad finita de correcciones. En 1960 Rosenblatt presentó en público una versión física, el Mark I, con una
             grilla de 20 × 20 fotocélulas como ojo.
           </p>
           <p>

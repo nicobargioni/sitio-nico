@@ -829,8 +829,8 @@ export function EscenaGalton() {
         <>
           <span className="ac-year">1886</span>
           <p>
-            Francis Galton, primo de Darwin, midió la altura de 928 hijos adultos y la de sus padres. Cada punto es una familia: a
-            la derecha padres más altos, arriba hijos más altos.
+            Francis Galton, medio primo de Darwin, reunió la altura de 928 hijos adultos y la de sus padres (205 parejas). Cada punto
+            es un hijo frente al promedio de sus padres: a la derecha padres más altos, arriba hijos más altos.
           </p>
           <p>Los puntos son datos simulados con la forma de los suyos.</p>
         </>,
