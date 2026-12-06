@@ -33,6 +33,9 @@ export default leccion;
 
 1. una línea en `app/academy/_algos/lecciones.ts`: `export { default as knn } from "./knn";`
 2. `ready: true` en el algoritmo dentro de `lib/academy.ts`.
+3. si la lección tiene `glosario.ts`: un import y una línea en `app/academy/_algos/glosarios.ts`
+   (`knn,` o `"arboles-de-decision": arbolesDeDecision,`). Con eso sus términos entran al índice de
+   `/academy/conceptos`. Si te olvidás, el build avisa por consola.
 
 Para probar tu lección en local antes de la integración, hacé esos dos cambios en tu copia y no los commitees
 (o avisá al integrador). Si al kit le falta algo, proponelo en tu reporte; no lo edites.
@@ -188,6 +191,19 @@ export const GLOSARIO: Glosario = {
 
 - Definiciones: 1-2 frases, sin jerga adentro, ejemplo cotidiano opcional. Clave en minúsculas con guiones.
 - Una clave inexistente se ve sin subrayado y avisa por consola en desarrollo: revisá la consola.
+
+### Conceptos (`/academy/conceptos`)
+
+- **Índice**: base + glosarios de `_algos/glosarios.ts`, sin duplicados. Si dos lecciones usan la misma clave, queda la
+  primera (base primero); si usan claves distintas para lo mismo, sumá el par en `ALIAS` de `_kit/glosario/profundas.ts`
+  (también se unen solas las entradas con el mismo nombre). El grupo temático sale de `conceptos/_datos/grupos.ts`; si
+  la clave no está ahí, toma el del paradigma de la lección.
+- **Dónde aparece**: se calcula en el build leyendo los `<Term k="…">` de `_algos/<lección>/**/*.tsx` (sólo lecciones con
+  `ready: true`; las carpetas `_…` no cuentan). Cada uso se asigna al `<Scene id title>` que lo contiene, así el link va
+  al capítulo. No hay que mantener nada a mano.
+- **Páginas profundas**: la clave va en `CLAVES_PROFUNDAS` (`_kit/glosario/profundas.ts`) y el contenido en
+  `conceptos/_datos/profundos-*.ts` (tipo `Profundo`); TypeScript falla si falta uno de los dos. El globo de `<Term>` muestra
+  "Ver más en Conceptos" sólo para esas claves (y sus alias).
 
 ## 6. Checklist de verificación (antes de reportar)
 

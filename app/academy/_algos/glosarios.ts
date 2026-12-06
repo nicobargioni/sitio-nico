@@ -1,0 +1,39 @@
+import type { Glosario } from "@/app/academy/_kit";
+import { GLOSARIO as arbolesDeDecision } from "./arboles-de-decision/glosario";
+import { GLOSARIO as clusteringJerarquico } from "./clustering-jerarquico/glosario";
+import { GLOSARIO as dbscan } from "./dbscan/glosario";
+import { GLOSARIO as gradientBoosting } from "./gradient-boosting/glosario";
+import { GLOSARIO as isolationForest } from "./isolation-forest/glosario";
+import { GLOSARIO as kMeans } from "./k-means/glosario";
+import { GLOSARIO as knn } from "./knn/glosario";
+import { GLOSARIO as mezclasGaussianas } from "./mezclas-gaussianas/glosario";
+import { GLOSARIO as naiveBayes } from "./naive-bayes/glosario";
+import { GLOSARIO as perceptronMulticapa } from "./perceptron-multicapa/glosario";
+import { GLOSARIO as randomForest } from "./random-forest/glosario";
+import { GLOSARIO as reglasDeAsociacion } from "./reglas-de-asociacion/glosario";
+import { GLOSARIO as regresionLineal } from "./regresion-lineal/glosario";
+import { GLOSARIO as regresionLogistica } from "./regresion-logistica/glosario";
+import { GLOSARIO as svm } from "./svm/glosario";
+
+/**
+ * Glosarios propios de cada lección, para el índice de /academy/conceptos.
+ * Lo actualiza el INTEGRADOR junto con `lecciones.ts`: un import y una línea por lección (clave = slug de la carpeta).
+ * Si te olvidás, el build avisa por consola qué lección tiene glosario y no está acá.
+ */
+export const GLOSARIOS_LECCIONES: Record<string, Glosario> = {
+  "regresion-lineal": regresionLineal,
+  "regresion-logistica": regresionLogistica,
+  knn,
+  "arboles-de-decision": arbolesDeDecision,
+  "random-forest": randomForest,
+  "gradient-boosting": gradientBoosting,
+  svm,
+  "naive-bayes": naiveBayes,
+  "perceptron-multicapa": perceptronMulticapa,
+  "k-means": kMeans,
+  "clustering-jerarquico": clusteringJerarquico,
+  dbscan,
+  "mezclas-gaussianas": mezclasGaussianas,
+  "isolation-forest": isolationForest,
+  "reglas-de-asociacion": reglasDeAsociacion,
+};

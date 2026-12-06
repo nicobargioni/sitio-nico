@@ -8,7 +8,8 @@ import { breadcrumbLd } from "@/lib/jsonld";
 import { paradigms, getParadigm, colorVar } from "@/lib/academy";
 
 export function generateStaticParams() {
-  return paradigms.map((p) => ({ paradigma: p.slug }));
+  // "conceptos" es una ruta estática propia (app/academy/conceptos): ningún paradigma puede llamarse así.
+  return paradigms.filter((p) => p.slug !== "conceptos").map((p) => ({ paradigma: p.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ paradigma: string }> }): Promise<Metadata> {
