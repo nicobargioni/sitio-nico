@@ -3,3 +3,4 @@
  * junto con `ready: true` en lib/academy.ts. Ver ACADEMY-FORMATO.md.
  */
 export { default as regresionLineal } from "./regresion-lineal";
+export { default as perceptronMulticapa } from "./perceptron-multicapa";
