@@ -10,3 +10,6 @@ export { default as knn } from "./knn";
 export { default as svm } from "./svm";
 export { default as clusteringJerarquico } from "./clustering-jerarquico";
 export { default as dbscan } from "./dbscan";
+export { default as arbolesDeDecision } from "./arboles-de-decision";
+export { default as randomForest } from "./random-forest";
+export { default as gradientBoosting } from "./gradient-boosting";
