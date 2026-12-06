@@ -44,7 +44,7 @@ export const paradigms: Paradigm[] = [
       { slug: "gradient-boosting", name: "Gradient boosting (XGBoost)", short: "Árboles en fila: cada uno corrige al anterior.", question: "¿Dónde se equivocó el modelo anterior?", ready: false },
       { slug: "svm", name: "Máquinas de vectores de soporte", short: "La frontera con el margen más ancho posible.", question: "¿Dónde trazo la línea más segura?", ready: false },
       { slug: "naive-bayes", name: "Naive Bayes", short: "Probabilidades combinadas, asumiendo independencia.", question: "¿Qué es más probable dada la evidencia?", ready: true },
-      { slug: "perceptron-multicapa", name: "Perceptrón multicapa", short: "Capas de neuronas simples que aprenden formas curvas.", question: "¿Y si la frontera no es recta?", ready: false },
+      { slug: "perceptron-multicapa", name: "Perceptrón multicapa", short: "Capas de neuronas simples que aprenden formas curvas.", question: "¿Y si la frontera no es recta?", ready: true },
     ],
   },
   {

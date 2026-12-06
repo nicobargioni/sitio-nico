@@ -5,3 +5,4 @@
 export { default as regresionLineal } from "./regresion-lineal";
 export { default as regresionLogistica } from "./regresion-logistica";
 export { default as naiveBayes } from "./naive-bayes";
+export { default as perceptronMulticapa } from "./perceptron-multicapa";
