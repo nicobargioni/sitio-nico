@@ -111,8 +111,8 @@ export const paradigms: Paradigm[] = [
       { slug: "anomalias-en-series", name: "Anomalías en series", short: "Separar tendencia, estacionalidad y lo raro para saber cuándo preocuparse.", question: "¿Esta caída es normal o es un problema?", ready: true },
       { slug: "impacto-causal", name: "Impacto causal y tests A/B", short: "Medir si un cambio funcionó o si fue la temporada.", question: "¿Funcionó el cambio o fue casualidad?", ready: false },
       { slug: "clientes", name: "Clientes: abandono, supervivencia y valor", short: "Quién se va a ir, cuándo, y cuánto vale cada cliente en total.", question: "¿A quién conviene retener?", ready: false },
-      { slug: "recomendacion", name: "Sistemas de recomendación", short: "Sugerir lo próximo a partir de lo que hicieron vos y gente parecida.", question: "¿Qué le muestro a esta persona?", ready: false },
-      { slug: "pagerank", name: "Grafos y PageRank", short: "La importancia de una página según quién la enlaza.", question: "¿Qué página importa más?", ready: false },
+      { slug: "recomendacion", name: "Sistemas de recomendación", short: "Sugerir lo próximo a partir de lo que hicieron vos y gente parecida.", question: "¿Qué le muestro a esta persona?", ready: true },
+      { slug: "pagerank", name: "Grafos y PageRank", short: "La importancia de una página según quién la enlaza.", question: "¿Qué página importa más?", ready: true },
     ],
   },
 ];
