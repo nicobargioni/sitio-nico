@@ -18,6 +18,8 @@ import { GLOSARIO as pca } from "./pca/glosario";
 import { GLOSARIO as tSneUmap } from "./t-sne-umap/glosario";
 import { GLOSARIO as seriesTemporales } from "./series-temporales/glosario";
 import { GLOSARIO as anomaliasEnSeries } from "./anomalias-en-series/glosario";
+import { GLOSARIO as bandidosMultibrazo } from "./bandidos-multibrazo/glosario";
+import { GLOSARIO as iteracionDeValor } from "./iteracion-de-valor/glosario";
 
 /**
  * Glosarios propios de cada lección, para el índice de /academy/conceptos.
@@ -44,4 +46,6 @@ export const GLOSARIOS_LECCIONES: Record<string, Glosario> = {
   "t-sne-umap": tSneUmap,
   "series-temporales": seriesTemporales,
   "anomalias-en-series": anomaliasEnSeries,
+  "bandidos-multibrazo": bandidosMultibrazo,
+  "iteracion-de-valor": iteracionDeValor,
 };

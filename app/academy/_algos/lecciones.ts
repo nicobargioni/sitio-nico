@@ -21,3 +21,5 @@ export { default as pca } from "./pca";
 export { default as tsneUmap } from "./t-sne-umap";
 export { default as seriesTemporales } from "./series-temporales";
 export { default as anomaliasEnSeries } from "./anomalias-en-series";
+export { default as bandidosMultibrazo } from "./bandidos-multibrazo";
+export { default as iteracionDeValor } from "./iteracion-de-valor";
