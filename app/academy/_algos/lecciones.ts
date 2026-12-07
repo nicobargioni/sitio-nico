@@ -27,3 +27,5 @@ export { default as qLearning } from "./q-learning";
 export { default as sarsa } from "./sarsa";
 export { default as recomendacion } from "./recomendacion";
 export { default as pagerank } from "./pagerank";
+export { default as impactoCausal } from "./impacto-causal";
+export { default as clientes } from "./clientes";

@@ -24,6 +24,8 @@ import { GLOSARIO as qLearning } from "./q-learning/glosario";
 import { GLOSARIO as sarsa } from "./sarsa/glosario";
 import { GLOSARIO as recomendacion } from "./recomendacion/glosario";
 import { GLOSARIO as pagerank } from "./pagerank/glosario";
+import { GLOSARIO as impactoCausal } from "./impacto-causal/glosario";
+import { GLOSARIO as clientes } from "./clientes/glosario";
 
 /**
  * Glosarios propios de cada lección, para el índice de /academy/conceptos.
@@ -56,4 +58,6 @@ export const GLOSARIOS_LECCIONES: Record<string, Glosario> = {
   sarsa,
   recomendacion,
   pagerank,
+  "impacto-causal": impactoCausal,
+  clientes,
 };
