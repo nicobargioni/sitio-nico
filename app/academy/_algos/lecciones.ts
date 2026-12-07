@@ -19,3 +19,5 @@ export { default as isolationForest } from "./isolation-forest";
 export { default as reglasDeAsociacion } from "./reglas-de-asociacion";
 export { default as pca } from "./pca";
 export { default as tsneUmap } from "./t-sne-umap";
+export { default as seriesTemporales } from "./series-temporales";
+export { default as anomaliasEnSeries } from "./anomalias-en-series";

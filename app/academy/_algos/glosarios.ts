@@ -16,6 +16,8 @@ import { GLOSARIO as regresionLogistica } from "./regresion-logistica/glosario";
 import { GLOSARIO as svm } from "./svm/glosario";
 import { GLOSARIO as pca } from "./pca/glosario";
 import { GLOSARIO as tSneUmap } from "./t-sne-umap/glosario";
+import { GLOSARIO as seriesTemporales } from "./series-temporales/glosario";
+import { GLOSARIO as anomaliasEnSeries } from "./anomalias-en-series/glosario";
 
 /**
  * Glosarios propios de cada lección, para el índice de /academy/conceptos.
@@ -40,4 +42,6 @@ export const GLOSARIOS_LECCIONES: Record<string, Glosario> = {
   "reglas-de-asociacion": reglasDeAsociacion,
   pca,
   "t-sne-umap": tSneUmap,
+  "series-temporales": seriesTemporales,
+  "anomalias-en-series": anomaliasEnSeries,
 };
