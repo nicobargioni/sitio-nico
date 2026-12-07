@@ -107,8 +107,8 @@ export const paradigms: Paradigm[] = [
     analogy: "Como pasar de aprender herramientas a armar muebles: el martillo y el serrucho son los mismos, lo que cambia es el plano.",
     color: "amber",
     algos: [
-      { slug: "series-temporales", name: "Series temporales y pronóstico", short: "Predecir el próximo valor de algo que cambia con el tiempo: ventas, tráfico, demanda.", question: "¿Cuánto vamos a vender el mes que viene?", ready: false },
-      { slug: "anomalias-en-series", name: "Anomalías en series", short: "Separar tendencia, estacionalidad y lo raro para saber cuándo preocuparse.", question: "¿Esta caída es normal o es un problema?", ready: false },
+      { slug: "series-temporales", name: "Series temporales y pronóstico", short: "Predecir el próximo valor de algo que cambia con el tiempo: ventas, tráfico, demanda.", question: "¿Cuánto vamos a vender el mes que viene?", ready: true },
+      { slug: "anomalias-en-series", name: "Anomalías en series", short: "Separar tendencia, estacionalidad y lo raro para saber cuándo preocuparse.", question: "¿Esta caída es normal o es un problema?", ready: true },
       { slug: "impacto-causal", name: "Impacto causal y tests A/B", short: "Medir si un cambio funcionó o si fue la temporada.", question: "¿Funcionó el cambio o fue casualidad?", ready: false },
       { slug: "clientes", name: "Clientes: abandono, supervivencia y valor", short: "Quién se va a ir, cuándo, y cuánto vale cada cliente en total.", question: "¿A quién conviene retener?", ready: false },
       { slug: "recomendacion", name: "Sistemas de recomendación", short: "Sugerir lo próximo a partir de lo que hicieron vos y gente parecida.", question: "¿Qué le muestro a esta persona?", ready: false },
