@@ -17,3 +17,5 @@ export { default as kMeans } from "./k-means";
 export { default as mezclasGaussianas } from "./mezclas-gaussianas";
 export { default as isolationForest } from "./isolation-forest";
 export { default as reglasDeAsociacion } from "./reglas-de-asociacion";
+export { default as bandidosMultibrazo } from "./bandidos-multibrazo";
+export { default as iteracionDeValor } from "./iteracion-de-valor";
