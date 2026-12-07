@@ -17,3 +17,5 @@ export { default as kMeans } from "./k-means";
 export { default as mezclasGaussianas } from "./mezclas-gaussianas";
 export { default as isolationForest } from "./isolation-forest";
 export { default as reglasDeAsociacion } from "./reglas-de-asociacion";
+export { default as qLearning } from "./q-learning";
+export { default as sarsa } from "./sarsa";
