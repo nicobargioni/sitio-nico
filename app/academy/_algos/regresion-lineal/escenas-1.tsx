@@ -391,8 +391,8 @@ export function EscenaRecta() {
           <p>Una regresión lineal con una sola variable es la ecuación de una recta:</p>
           <div className="ac-eq">ŷ = w · x + b</div>
           <p>
-            <strong>x</strong> es lo que conocés (los grados). <strong>ŷ</strong>, que se lee «y sombrero», es lo que
-            la recta predice (los kilos). La recta cian del gráfico es una con w y b elegidos al azar.
+            <strong>x</strong> es lo que conocés (los grados): una <Term k="variable">variable</Term>. <strong>ŷ</strong>, que se lee «y sombrero», es lo que
+            la recta predice (los kilos, el <Term k="target">target</Term>). La recta cian del gráfico es una con w y b elegidos al azar.
           </p>
         </>,
         <>
@@ -408,7 +408,7 @@ export function EscenaRecta() {
         </>,
         <>
           <p>
-            Para cada punto medimos el <strong><Term k="residuo">residuo</Term></strong>: la distancia vertical entre el valor real y lo que dice
+            Para cada punto medimos el <Term k="error">error</Term>, que acá se llama <strong><Term k="residuo">residuo</Term></strong>: la distancia vertical entre el valor real y lo que dice
             la recta.
           </p>
           <div className="ac-eq">eᵢ = yᵢ − ŷᵢ</div>
