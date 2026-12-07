@@ -29,3 +29,6 @@ export { default as recomendacion } from "./recomendacion";
 export { default as pagerank } from "./pagerank";
 export { default as impactoCausal } from "./impacto-causal";
 export { default as clientes } from "./clientes";
+export { default as autoentrenamiento } from "./autoentrenamiento";
+export { default as propagacionDeEtiquetas } from "./propagacion-de-etiquetas";
+export { default as svmTransductivo } from "./svm-transductivo";

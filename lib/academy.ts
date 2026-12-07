@@ -77,9 +77,9 @@ export const paradigms: Paradigm[] = [
     analogy: "Como aprender un idioma con un diccionario chico y muchas películas sin subtítulos: lo poco que sabés te ayuda a deducir el resto por contexto.",
     color: "violet",
     algos: [
-      { slug: "autoentrenamiento", name: "Autoentrenamiento", short: "El modelo etiqueta lo que tiene claro y se reentrena con eso.", question: "¿Puedo confiar en mis propias predicciones?", ready: false },
-      { slug: "propagacion-de-etiquetas", name: "Propagación de etiquetas", short: "Las etiquetas se contagian a los vecinos por un grafo.", question: "¿Qué etiqueta tienen mis vecinos?", ready: false },
-      { slug: "svm-transductivo", name: "SVM transductivo", short: "La frontera que además evita cortar zonas densas sin etiquetar.", question: "¿Por dónde pasa la frontera si miro todos los datos?", ready: false },
+      { slug: "autoentrenamiento", name: "Autoentrenamiento", short: "El modelo etiqueta lo que tiene claro y se reentrena con eso.", question: "¿Puedo confiar en mis propias predicciones?", ready: true },
+      { slug: "propagacion-de-etiquetas", name: "Propagación de etiquetas", short: "Las etiquetas se contagian a los vecinos por un grafo.", question: "¿Qué etiqueta tienen mis vecinos?", ready: true },
+      { slug: "svm-transductivo", name: "SVM transductivo", short: "La frontera que además evita cortar zonas densas sin etiquetar.", question: "¿Por dónde pasa la frontera si miro todos los datos?", ready: true },
     ],
   },
   {

@@ -26,6 +26,9 @@ import { GLOSARIO as recomendacion } from "./recomendacion/glosario";
 import { GLOSARIO as pagerank } from "./pagerank/glosario";
 import { GLOSARIO as impactoCausal } from "./impacto-causal/glosario";
 import { GLOSARIO as clientes } from "./clientes/glosario";
+import { GLOSARIO as autoentrenamiento } from "./autoentrenamiento/glosario";
+import { GLOSARIO as propagacionDeEtiquetas } from "./propagacion-de-etiquetas/glosario";
+import { GLOSARIO as svmTransductivo } from "./svm-transductivo/glosario";
 
 /**
  * Glosarios propios de cada lección, para el índice de /academy/conceptos.
@@ -60,4 +63,7 @@ export const GLOSARIOS_LECCIONES: Record<string, Glosario> = {
   pagerank,
   "impacto-causal": impactoCausal,
   clientes,
+  autoentrenamiento,
+  "propagacion-de-etiquetas": propagacionDeEtiquetas,
+  "svm-transductivo": svmTransductivo,
 };
