@@ -93,8 +93,8 @@ export const paradigms: Paradigm[] = [
     algos: [
       { slug: "bandidos-multibrazo", name: "Bandidos multibrazo", short: "Explorar opciones nuevas o explotar la mejor conocida.", question: "¿Pruebo algo nuevo o voy a lo seguro?", ready: true },
       { slug: "iteracion-de-valor", name: "Iteración de valor", short: "Calcular cuánto vale cada estado si conozco las reglas del juego.", question: "¿Cuánto vale estar acá?", ready: true },
-      { slug: "q-learning", name: "Q-Learning", short: "Una tabla de cuánto conviene cada acción, aprendida a prueba y error.", question: "¿Qué hago en esta situación?", ready: false },
-      { slug: "sarsa", name: "SARSA", short: "Como Q-Learning, pero aprende de lo que realmente hace.", question: "¿Y si explorar tiene costo?", ready: false },
+      { slug: "q-learning", name: "Q-Learning", short: "Una tabla de cuánto conviene cada acción, aprendida a prueba y error.", question: "¿Qué hago en esta situación?", ready: true },
+      { slug: "sarsa", name: "SARSA", short: "Como Q-Learning, pero aprende de lo que realmente hace.", question: "¿Y si explorar tiene costo?", ready: true },
     ],
   },
   {

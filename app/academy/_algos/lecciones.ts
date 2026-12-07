@@ -23,3 +23,5 @@ export { default as seriesTemporales } from "./series-temporales";
 export { default as anomaliasEnSeries } from "./anomalias-en-series";
 export { default as bandidosMultibrazo } from "./bandidos-multibrazo";
 export { default as iteracionDeValor } from "./iteracion-de-valor";
+export { default as qLearning } from "./q-learning";
+export { default as sarsa } from "./sarsa";

@@ -20,6 +20,8 @@ import { GLOSARIO as seriesTemporales } from "./series-temporales/glosario";
 import { GLOSARIO as anomaliasEnSeries } from "./anomalias-en-series/glosario";
 import { GLOSARIO as bandidosMultibrazo } from "./bandidos-multibrazo/glosario";
 import { GLOSARIO as iteracionDeValor } from "./iteracion-de-valor/glosario";
+import { GLOSARIO as qLearning } from "./q-learning/glosario";
+import { GLOSARIO as sarsa } from "./sarsa/glosario";
 
 /**
  * Glosarios propios de cada lección, para el índice de /academy/conceptos.
@@ -48,4 +50,6 @@ export const GLOSARIOS_LECCIONES: Record<string, Glosario> = {
   "anomalias-en-series": anomaliasEnSeries,
   "bandidos-multibrazo": bandidosMultibrazo,
   "iteracion-de-valor": iteracionDeValor,
+  "q-learning": qLearning,
+  sarsa,
 };
